@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+
+  --font-sans: "Inter", sans-serif;
+
+  --radius-pill: 999px;
+  --radius-card: 24px;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  scroll-behavior: smooth;
+}
+
+/* Utilidades de tema vinculadas a las variables de :root */
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.bg-bg {
+  background-color: var(--color-bg);
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.bg-footer {
+  background-color: var(--color-footer);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+}
+
+.bg-accent\/10 {
+  background-color: color-mix(in oklab, var(--color-accent) 10%, transparent);
+}
+
+.bg-accent\/15 {
+  background-color: color-mix(in oklab, var(--color-accent) 15%, transparent);
+}
+
+.text-text {
+  color: var(--color-text);
+}
+
+.text-muted {
+  color: var(--color-muted);
+}
+
+.text-on-accent {
+  color: var(--color-on-accent);
+}
+
+.placeholder\:text-muted::placeholder {
+  color: var(--color-muted);
+}
+
+.hover\:text-text:hover {
+  color: var(--color-text);
+}
+
+.hover\:text-accent:hover {
+  color: var(--color-accent);
+}
+
+.hover\:bg-accent:hover,
+.focus\:bg-accent:focus {
+  background-color: var(--color-accent);
+}
+
+.hover\:text-on-accent:hover,
+.focus\:text-on-accent:focus {
+  color: var(--color-on-accent);
+}
+
+.border-muted\/20 {
+  border-color: color-mix(in oklab, var(--color-muted) 20%, transparent);
+}
+
+.border-muted\/30 {
+  border-color: color-mix(in oklab, var(--color-muted) 30%, transparent);
+}
+
+.divide-muted\/20 > :not(:last-child) {
+  border-color: color-mix(in oklab, var(--color-muted) 20%, transparent);
+}
+
+.focus\:border-accent:focus {
+  border-color: var(--color-accent);
+}
+
+.invalid\:not-placeholder-shown\:border-error:invalid:not(:placeholder-shown) {
+  border-color: var(--color-error);
+}
+
+.from-accent {
+  --tw-gradient-from: var(--color-accent);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position, 0%), var(--tw-gradient-to) var(--tw-gradient-to-position, 100%));
+}
+
+.to-text {
+  --tw-gradient-to: var(--color-text);
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position, 0%), var(--tw-gradient-to) var(--tw-gradient-to-position, 100%));
+}
+
+.rounded-pill {
+  border-radius: var(--radius-pill);
+}
+
+.rounded-card {
+  border-radius: var(--radius-card);
+}
+
+.target\:bg-accent:target {
+  background-color: var(--color-accent);
+}
+
+.target\:text-on-accent:target {
+  color: var(--color-on-accent);
+}
+
+.group:target .group-target\:text-on-accent\/80 {
+  color: color-mix(in oklab, var(--color-on-accent) 80%, transparent);
+}
+
+.group:target .group-target\:text-on-accent\/90 {
+  color: color-mix(in oklab, var(--color-on-accent) 90%, transparent);
+}

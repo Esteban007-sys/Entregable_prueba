@@ -5,32 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Valhalla</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <style type="text/tailwindcss">
-    @theme {
-      --color-bg: #0D121C;
-      --color-surface: #1C2333;
-      --color-footer: #1E293B;
-      --color-accent: #D6F98A;
-      --color-text: #FFFFFF;
-      --color-muted: #8A93A6;
-      --color-on-accent: #0D121C;
-      --color-error: #FF6B6B;
-
-      --font-sans: "Inter", sans-serif;
-
-      --radius-pill: 999px;
-      --radius-card: 24px;
-    }
-  </style>
+  <link rel="stylesheet" href="./css/estilos.css" />
 </head>
+
 <body class="bg-bg text-slate-200 font-sans antialiased overflow-x-hidden">
   <header id="home" class="relative overflow-hidden bg-bg">
-    <div class="pointer-events-none absolute -top-24 -left-24 h-96 w-96 rounded-full bg-accent/15 blur-3xl" aria-hidden="true"></div>
+    <div class="pointer-events-none absolute -top-24 -left-24  h-96 w-96 rounded-full bg-accent/15 blur-3xl" aria-hidden="true"></div>
 
     <nav class="relative z-20 flex w-full flex-wrap items-center justify-between px-6 py-6 sm:px-12 lg:px-16">
-      <a href="#home" class="text-xl font-bold tracking-tight text-text">
-        Valhalla
-      </a>
+      <a href="#home" class="text-xl font-bold tracking-tight text-text">Valhalla</a>
 
       <input type="checkbox" id="menu-toggle" class="peer hidden" />
 
@@ -42,53 +25,37 @@
 
       <ul class="hidden w-full flex-col gap-4 pt-6 peer-checked:flex md:flex md:w-auto md:flex-row md:items-center md:gap-8 md:pt-0">
         <li>
-          <a href="#home" class="block text-sm font-medium text-text transition-colors hover:text-accent">
-            Inicio
-          </a>
+          <a href="#home" class="block text-sm font-medium text-text transition-colors hover:text-accent">Inicio</a>
         </li>
         <li>
-          <a href="#about" class="block text-sm font-medium text-muted transition-colors hover:text-text">
-            Nosotros
-          </a>
+          <a href="#about" class="block text-sm font-medium text-muted transition-colors hover:text-text">Nosotros</a>
         </li>
         <li>
-          <a href="#services" class="block text-sm font-medium text-muted transition-colors hover:text-text">
-            Servicios
-          </a>
+          <a href="#services" class="block text-sm font-medium text-muted transition-colors hover:text-text">Servicios</a>
         </li>
         <li>
-          <a href="#faq" class="block text-sm font-medium text-muted transition-colors hover:text-text">
-            Preguntas
-          </a>
+          <a href="#faq" class="block text-sm font-medium text-muted transition-colors hover:text-text">Preguntas</a>
         </li>
         <li>
-          <a href="#testimonials" class="block text-sm font-medium text-muted transition-colors hover:text-text">
-            Testimonios
-          </a>
+          <a href="#testimonials" class="block text-sm font-medium text-muted transition-colors hover:text-text">Testimonios</a>
         </li>
       </ul>
     </nav>
 
     <div class="relative mx-auto max-w-4xl px-6 pt-16 pb-24 text-center sm:pt-24 sm:pb-32 lg:px-8">
       <h1 class="text-4xl font-bold tracking-tight text-text sm:text-6xl">
-        <span class="bg-linear-to-r from-accent to-text bg-clip-text text-transparent">
-          Soluciones inteligentes para hacer crecer
-        </span>
+        <span class="bg-linear-to-r from-accent to-text bg-clip-text text-transparent">Soluciones inteligentes para hacer crecer</span>
         <br />
-        tu negocio en línea
-      </h1>
+        tu negocio en línea</h1>
 
       <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
         Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
-        ayudamos a lanzar software confiable.
-      </p>
+        ayudamos a lanzar software confiable.</p>
 
       <form class="mx-auto mt-10 flex max-w-md items-center gap-3">
         <label for="email-address" class="sr-only">Correo electrónico</label>
         <input id="email-address" name="email" type="email" autocomplete="email" required placeholder="example@gmail.com" class="min-w-0 flex-auto rounded-pill border border-muted/30 bg-surface px-5 py-3 text-sm text-text placeholder:text-muted focus:border-accent focus:outline-none invalid:not-placeholder-shown:border-error" />
-        <button type="submit" class="flex-none cursor-pointer rounded-pill bg-accent px-7 py-3 text-sm font-semibold text-on-accent transition hover:opacity-90">
-          Suscribirme
-        </button>
+        <button type="submit" class="flex-none cursor-pointer rounded-pill bg-accent px-7 py-3 text-sm font-semibold text-on-accent transition hover:opacity-90">Suscribirme</button>
       </form>
     </div>
   </header>
@@ -99,19 +66,14 @@
 
       <div class="relative z-10 mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16">
         <div>
-          <span class="inline-block rounded-pill bg-surface px-4 py-1.5 text-xs font-medium text-text">
-            Nosotros
-          </span>
+          <span class="inline-block rounded-pill bg-surface px-4 py-1.5 text-xs font-medium text-text">Nosotros</span>
 
-          <h2 class="mt-5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-            El mejor lugar para auditar tu software
-          </h2>
+          <h2 class="mt-5 text-3xl font-bold tracking-tight text-text sm:text-4xl">El mejor lugar para auditar tu software</h2>
 
           <p class="mt-5 max-w-lg text-base leading-relaxed text-muted">
             Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
             vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
-            concretos para corregir.
-          </p>
+            concretos para corregir.</p>
 
           <div class="mt-8">
             <a href="#services" class="inline-flex items-center gap-2.5 rounded-pill bg-accent px-7 py-3.5 text-sm font-semibold text-on-accent transition hover:opacity-90">
@@ -133,18 +95,13 @@
     <section id="services" class="relative py-20 lg:py-24">
       <div class="mx-auto grid max-w-6xl grid-cols-1 items-start gap-12 px-6 lg:grid-cols-2 lg:gap-16">
         <div>
-          <span class="inline-block rounded-pill bg-surface px-4 py-1.5 text-xs font-medium text-text">
-            Cómo funciona
-          </span>
+          <span class="inline-block rounded-pill bg-surface px-4 py-1.5 text-xs font-medium text-text">Cómo funciona</span>
 
-          <h2 class="mt-5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-            Acompañamos a equipos en toda Latinoamérica
-          </h2>
+          <h2 class="mt-5 text-3xl font-bold tracking-tight text-text sm:text-4xl">Acompañamos a equipos en toda Latinoamérica</h2>
 
           <p class="mt-5 max-w-lg text-base leading-relaxed text-muted">
             Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
-            mientras crecen.
-          </p>
+            mientras crecen.</p>
         </div>
 
         <ul class="space-y-8">
@@ -156,12 +113,8 @@
             </div>
 
             <div>
-              <h3 class="text-lg font-semibold text-text">
-                Publicación
-              </h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-muted">
-                Planea, revisa y publica cada versión con controles de calidad automáticos.
-              </p>
+              <h3 class="text-lg font-semibold text-text">Publicación</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-muted">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
             </div>
           </li>
 
@@ -174,12 +127,8 @@
             </div>
 
             <div>
-              <h3 class="text-lg font-semibold text-text">
-                Analítica
-              </h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-muted">
-                Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.
-              </p>
+              <h3 class="text-lg font-semibold text-text">Analítica</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-muted">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
             </div>
           </li>
 
@@ -191,12 +140,8 @@
             </div>
 
             <div>
-              <h3 class="text-lg font-semibold text-text">
-                Acompañamiento
-              </h3>
-              <p class="mt-1.5 text-sm leading-relaxed text-muted">
-                Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
-              </p>
+              <h3 class="text-lg font-semibold text-text">Acompañamiento</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-muted">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
             </div>
           </li>
         </ul>
@@ -204,7 +149,150 @@
     </section>
   </main>
 
-  <footer>
+  <section id="faq" class="relative py-20 lg:py-24">
+    <div class="pointer-events-none absolute -left-32 top-1/2 h-96 w-96 -translate-y-1/2 rounded-full bg-accent/10 blur-3xl" aria-hidden="true"></div>
+
+    <div class="relative z-10 mx-auto grid max-w-6xl grid-cols-1 items-start gap-12 px-6 lg:grid-cols-12 lg:gap-16">
+      <div class="divide-y divide-muted/20 border-y border-muted/20 lg:col-span-7">
+        <details class="group py-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-medium text-text sm:text-lg [&::-webkit-details-marker]:hidden">
+            <span>¿Cómo me registro en el servicio?</span>
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent text-sm font-bold text-on-accent transition-transform duration-200 group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 pr-8 text-sm leading-relaxed text-muted">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+        </details>
+
+        <details class="group py-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-medium text-text sm:text-lg [&::-webkit-details-marker]:hidden">
+            <span>¿Qué debo preparar antes de empezar?</span>
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent text-sm font-bold text-on-accent transition-transform duration-200 group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 pr-8 text-sm leading-relaxed text-muted">Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+        </details>
+
+        <details class="group py-6">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-medium text-text sm:text-lg [&::-webkit-details-marker]:hidden">
+            <span>¿Mi empresa necesita un equipo técnico propio?</span>
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent text-sm font-bold text-on-accent transition-transform duration-200 group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-3 pr-8 text-sm leading-relaxed text-muted">No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+        </details>
+      </div>
+
+      <div class="lg:col-span-5">
+        <h2 class="text-3xl font-bold tracking-tight text-text sm:text-4xl">¿Cómo podemos ayudarte?</h2>
+
+        <p class="mt-4 text-base leading-relaxed text-muted">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+
+        <form class="mt-8 flex items-center gap-3">
+          <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+          <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="example@gmail.com" class="min-w-0 flex-auto rounded-pill border border-muted/30 bg-surface px-5 py-3 text-sm text-text placeholder:text-muted focus:border-accent focus:outline-none invalid:not-placeholder-shown:border-error" />
+          <button type="submit" class="flex-none cursor-pointer rounded-pill bg-accent px-6 py-3 text-sm font-semibold text-on-accent transition hover:opacity-90">Suscribirme</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section id="testimonials" class="relative py-20 lg:py-24">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+      <div>
+        <span class="inline-block rounded-pill bg-surface px-4 py-1.5 text-xs font-medium text-text">
+          Testimonios
+        </span>
+        <h2 class="mt-5 text-3xl font-bold tracking-tight text-text sm:text-4xl">
+          Lo que dicen nuestros clientes
+        </h2>
+      </div>
+
+      <div class="flex items-center gap-3" aria-label="Navegación de testimonios">
+        <a href="#testimonial-1" aria-label="Ver testimonio 1" class="flex h-11 w-11 items-center justify-center rounded-full bg-surface text-sm font-semibold text-text transition-colors hover:bg-accent hover:text-on-accent focus:bg-accent focus:text-on-accent">
+          1
+        </a>
+        <a href="#testimonial-2" aria-label="Ver testimonio 2" class="flex h-11 w-11 items-center justify-center rounded-full bg-surface text-sm font-semibold text-text transition-colors hover:bg-accent hover:text-on-accent focus:bg-accent focus:text-on-accent">
+          2
+        </a>
+        <a href="#testimonial-3" aria-label="Ver testimonio 3" class="flex h-11 w-11 items-center justify-center rounded-full bg-surface text-sm font-semibold text-text transition-colors hover:bg-accent hover:text-on-accent focus:bg-accent focus:text-on-accent">
+          3
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-12 flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <article id="testimonial-1" class="group w-full shrink-0 snap-start rounded-card bg-surface p-8 text-text transition-colors target:bg-accent target:text-on-accent md:w-[calc(50%-0.75rem)] lg:w-[calc(42%-0.75rem)]">
+        <div class="flex items-center gap-4">
+          <img src="./assets/img/avatar-1.jpg" alt="Foto de Amelia Ortiz" class="h-14 w-14 rounded-full bg-bg object-cover" />
+          <div>
+            <h3 class="text-lg font-bold">
+              Amelia Ortiz
+            </h3>
+            <p class="text-sm text-muted group-target:text-on-accent/80">
+              Gerente general
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-6 text-sm leading-relaxed text-muted group-target:text-on-accent/90">
+          "Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."
+        </p>
+      </article>
+
+      <article id="testimonial-2" class="group w-full shrink-0 snap-start rounded-card bg-surface p-8 text-text transition-colors target:bg-accent target:text-on-accent md:w-[calc(50%-0.75rem)] lg:w-[calc(42%-0.75rem)]">
+        <div class="flex items-center gap-4">
+          <img src="./assets/img/avatar-2.jpg" alt="Foto de Jacobo Restrepo" class="h-14 w-14 rounded-full bg-bg object-cover" />
+          <div>
+            <h3 class="text-lg font-bold">
+              Jacobo Restrepo
+            </h3>
+            <p class="text-sm text-muted group-target:text-on-accent/80">
+              CTO
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-6 text-sm leading-relaxed text-muted group-target:text-on-accent/90">
+          "Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."
+        </p>
+      </article>
+
+      <article id="testimonial-3" class="group w-full shrink-0 snap-start rounded-card bg-surface p-8 text-text transition-colors target:bg-accent target:text-on-accent md:w-[calc(50%-0.75rem)] lg:w-[calc(42%-0.75rem)]">
+        <div class="flex items-center gap-4">
+          <img src="./assets/img/avatar-3.jpg" alt="Foto de Mariana Quintero" class="h-14 w-14 rounded-full bg-bg object-cover" />
+          <div>
+            <h3 class="text-lg font-bold">
+              Mariana Quintero
+            </h3>
+            <p class="text-sm text-muted group-target:text-on-accent/80">
+              Líder de producto
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-6 text-sm leading-relaxed text-muted group-target:text-on-accent/90">
+          "Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."
+        </p>
+      </article>
+    </div>
+  </div>
+    </section>
+  <footer class="bg-footer">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-muted sm:flex-row">
+      <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+
+      <ul class="flex flex-wrap items-center gap-6">
+        <li>
+          <a href="#about" class="transition-colors hover:text-text">Nosotros</a>
+        </li>
+        <li>
+          <a href="#services" class="transition-colors hover:text-text">Servicios</a>
+        </li>
+        <li>
+          <a href="#testimonials" class="transition-colors hover:text-text">Testimonios</a>
+        </li>
+        <li>
+          <a href="#home" class="font-medium text-text transition-colors hover:text-accent">Volver arriba ↑</a>
+        </li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
