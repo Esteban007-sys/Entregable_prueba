@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Proyecto</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-bg: #0D121C;
+      --color-surface: #1C2333;
+      --color-footer: #1E293B;
+      --color-accent: #D6F98A;
+      --color-text: #FFFFFF;
+      --color-muted: #8A93A6;
+      --color-on-accent: #0D121C;
+      --color-error: #FF6B6B;
+
+      --font-sans: "Inter", sans-serif;
+
+      --radius-pill: 999px;
+      --radius-card: 24px;
+    }
+  </style>
+</head>
+<body class="bg-bg text-slate-200 font-sans antialiased overflow-x-hidden">
+  <header class="relative overflow-hidden bg-bg">
+    <div
+      class="pointer-events-none absolute -top-24 -left-24 h-96 w-96 rounded-full bg-accent/15 blur-3xl"
+      aria-hidden="true"
+    ></div>
+
+    <nav class="relative z-10 flex w-full items-center justify-between px-6 py-6 sm:px-12 lg:px-16">
+      <a href="#home" class="text-xl font-bold tracking-tight text-text">
+        Software
+      </a>
+
+      <ul class="hidden items-center gap-8 md:flex">
+        <li>
+          <a href="#home" class="text-sm font-medium text-text transition-colors hover:text-accent">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="#nosotros" class="text-sm font-medium text-muted transition-colors hover:text-text">
+            About Us
+          </a>
+        </li>
+        <li>
+          <a href="#servicios" class="text-sm font-medium text-muted transition-colors hover:text-text">
+            Service
+          </a>
+        </li>
+        <li>
+          <a href="#testimonios" class="text-sm font-medium text-muted transition-colors hover:text-text">
+            Testimonials
+          </a>
+        </li>
+        <li>
+          <a href="#precios" class="text-sm font-medium text-muted transition-colors hover:text-text">
+            Pricing
+          </a>
+        </li>
+      </ul>
+
+      <button
+        type="button"
+        aria-label="Abrir menú"
+        class="inline-flex cursor-pointer items-center justify-center rounded-pill p-2 text-muted hover:text-text md:hidden"
+      >
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </nav>
+
+    <div class="relative mx-auto max-w-4xl px-6 pt-16 pb-24 text-center sm:pt-24 sm:pb-32 lg:px-8">
+      <h1 class="text-4xl font-bold tracking-tight text-text sm:text-6xl">
+        <span class="bg-linear-to-r from-accent to-text bg-clip-text text-transparent">
+          Smarter Solutions To Grow
+        </span>
+        <br />
+        Your Business Online
+      </h1>
+
+      <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim animi perspiciatis sunt
+        explicabo, autem nesciunt officia totam vero deleniti maiores illo possimus accusantium
+        nisi, quos dolore reprehenderit praesentium ipsum ut.
+      </p>
+
+      <form class="mx-auto mt-10 flex max-w-md items-center gap-3">
+        <label for="email-address" class="sr-only">Email address</label>
+        <input
+          id="email-address"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+          placeholder="example@gmail.com"
+          class="min-w-0 flex-auto rounded-pill border border-muted/30 bg-surface px-5 py-3 text-sm text-text placeholder:text-muted focus:border-accent focus:outline-none invalid:not-placeholder-shown:border-error"
+        />
+        <button
+          type="submit"
+          class="flex-none cursor-pointer rounded-pill bg-accent px-7 py-3 text-sm font-semibold text-on-accent transition hover:opacity-90"
+        >
+          Signup
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+  </main>
+
+  <footer>
+  </footer>
+</body>
+</html>
